@@ -10,8 +10,8 @@ A decision tree, iteratively, divides the data into subgroups on the independent
 
 Consider the following data:
 
-Passenger Id	Survived	Passenger Class	Sex
-1	<pre><code></code></pre>No	3	male
+Passenger Id	Survived     Passenger Class	Sex
+1	No	3	male
 2	Yes	1	female
 3	Yes	3	female
 4	Yes	1	female
@@ -34,4 +34,70 @@ Passenger Id	Survived	Passenger Class	Sex
 
 Let us create a decision tree manually. This is what we need to do, step by step. First, we divide the data into subgroups on Passenger Class.
 
+Passenger Id	Survived	Passenger Class	Sex
+2	1	1	female
+4	1	1	female
+7	0	1	male
+12	1	1	female
+
+***
+
+10	1	2	female
+16	1	2	female
+18	1	2	male
+
+***
+
+1	0	3	male
+3	1	3	female
+5	0	3	male
+6	0	3	male
+8	0	3	male
+9	1	3	female
+11	1	3	female
+13	0	3	male
+14	0	3	male
+15	0	3	female
+17	0	3	male
+19	0	3	female
+20	1	3	female
+
+Then, we divide each subgroup into subgroups on Sex.
+
+Passenger Id	Survived	Passenger Class	Sex
+2	1	1	female
+4	1	1	female
+12	1	1	female
+
+***
+
+7	0	1	male
+
+***
+
+10	1	2	female
+16	1	2	female
+
+***
+
+18	1	2	male
+
+***
+
+3	1	3	female
+9	1	3	female
+11	1	3	female
+15	0	3	female
+19	0	3	female
+20	1	3	female
+
+***
+
+1	0	3	male
+5	0	3	male
+6	0	3	male
+8	0	3	male
+13	0	3	male
+14	0	3	male
+17	0	3	male
 
